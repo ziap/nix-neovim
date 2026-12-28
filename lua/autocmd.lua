@@ -29,7 +29,7 @@ autocmd('QuickFixCmdPost', {
 -- Highlight yank
 autocmd('TextYankPost', {
   callback = function()
-    vim.highlight.on_yank {
+    vim.hl.hl_op {
       higroup = 'Visual',
       timeout = 100,
     }
